@@ -1,4 +1,3 @@
-
 # Playwright Testing Repository
 
 A Playwright test suite written in TypeScript for end-to-end testing. The suite includes examples and automation scenarios for [Automation Exercise](https://automationexercise.com/) and the [official Playwright website](https://playwright.dev/).
@@ -24,8 +23,8 @@ A Playwright test suite written in TypeScript for end-to-end testing. The suite 
 Clone the repository and install the project dependencies:
 
 ```bash
-git clone https://github.com/neimex23/TestingRepo.git
-cd TestingRepo
+git clone https://github.com/horacioduarte1995/TallerTesting2026.git
+cd TallerTesting2026
 npm ci
 npx playwright install --with-deps
 ```
