@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 
-test('Test Case 7: Verify Test Cases Page', async ({ page }) => {
+test('Test Case 7: Verify Test Cases Page', { tag: '@regression' }, async ({ page }) => {
 
   // Evitar Ads de Google que pueden interferir con la navegación
   await page.route('**/*', (route) => {

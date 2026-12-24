@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 
-test('Test Case 10: Verify Subscription in home page', async ({ page }) => {
+test('Test Case 10: Verify Subscription in home page', { tag: '@regression' }, async ({ page }) => {
 
   // 1-2. Ir al sitio
   await page.goto('http://automationexercise.com');

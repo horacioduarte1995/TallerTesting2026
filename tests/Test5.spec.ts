@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 
-test('Test Case 5: Register User with existing email', async ({ page }) => {
+test('Test Case 5: Register User with existing email', { tag: '@regression' }, async ({ page }) => {
   const emailFijo = 'test_laboratorio_valido@gmail.com';
   const nombreFijo = 'Usuario Prueba';
 

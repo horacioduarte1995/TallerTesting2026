@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test';
 
 // 1. Launch browser
-test('Test Case 3: Login User with incorrect email and password', async ({ page }) => {
+test('Test Case 3: Login User with incorrect email and password', { tag: '@regression' }, async ({ page }) => {
   
   // 2. Navigate to url 'http://automationexercise.com'
   await page.goto('https://automationexercise.com');
