@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 
-test('Test Case 6: Contact Us Form', async ({ page }) => {
+test('Test Case 6: Contact Us Form', { tag: '@regression' }, async ({ page }) => {
   
   // Evitar Ads de Google que pueden interferir con la navegación
   await page.route('**/*', (route) => {
@@ -53,6 +53,9 @@ test('Test Case 6: Contact Us Form', async ({ page }) => {
   page.on('dialog', async dialog => {
     await dialog.accept();
   });
+
+  // Esperar a que la página termine de registrar el manejador del formulario antes de enviarlo
+  await page.waitForLoadState('domcontentloaded');
 
   // 8. Click 'Submit' button
   await page.click('input[data-qa="submit-button"]');

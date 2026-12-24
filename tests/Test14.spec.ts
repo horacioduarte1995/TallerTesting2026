@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 
-test('Flujo completo: Agregar productos, checkout, pago y eliminación de cuenta', async ({ page }) => {
+test('Flujo completo: Agregar productos, checkout, pago y eliminación de cuenta', { tag: '@regression' }, async ({ page }) => {
 
   // Evitar Ads de Google que pueden interferir con la navegación
   await page.route('**/*', (route) => {

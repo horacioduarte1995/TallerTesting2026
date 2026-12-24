@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test';
 
 // 1. Launch browser (ya está implícito al iniciar el test)
-test('Test Case 12: Add Products in Cart', async ({ page }) => {
+test('Test Case 12: Add Products in Cart', { tag: '@regression' }, async ({ page }) => {
   
   // Evitar Ads de Google que pueden interferir con la navegación
   await page.route('**/*', (route) => {

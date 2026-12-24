@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 
-test('Test Case 24: Download Invoice after purchase order', async ({ page }) => {
+test('Test Case 24: Download Invoice after purchase order', { tag: '@regression' }, async ({ page }) => {
    
   // Evitar Ads de Google que pueden interferir con la navegación
   await page.route('**/*', (route) => {

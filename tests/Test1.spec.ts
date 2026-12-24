@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 
-test('Test Case 1: Register User', async ({ page }) => {
+test('Test Case 1: Register User', { tag: '@regression' }, async ({ page }) => {
   // 1. Launch browser (ya está implícito al iniciar el test)
 
   // Evitar Ads de Google que pueden interferir con la navegación
